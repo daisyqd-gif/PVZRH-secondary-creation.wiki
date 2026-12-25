@@ -1,0 +1,1 @@
+The custom plant class framework comes with some custom plants. 
